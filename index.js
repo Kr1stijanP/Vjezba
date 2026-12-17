@@ -1,6 +1,6 @@
 import express from 'express';
 import brodovi from './routes/brodovi.js'
-import rentals from './routes/rentals.js'
+import rentals from './brodovi.js'
 import path from 'path';
 
 const app = express();
